@@ -1,46 +1,22 @@
 # Hisab App v2 (Flutter, Offline)
 
-Mohon er jonno banano. Internet charai chole, sob data phone ei thake.
+Built for Mohon. Works without internet — all data stays on the phone.
 
-## Ki ki ase
+## Features
 
-- **Dashboard:** Total balance, income, cost, ar **bKash / Cash balance alada** kore dekha jay. Samne kon project delivery dite hobe setao dekha jay.
-- **Hisab:** Earning ar Costing er sob hisab. Income/Cost add, category, note, bKash/Cash/Nagad/Bank, date. Delete korte item long-press.
-- **Project Orders:** Project er naam, customer, full price, advance, **due auto hisab**, delivery date. Prottek project e equipment/khoroch add kora jay (ki kinso + price), **total cost** ar **profit (price - cost)** auto dekha jay.
-- **Daily notification:** Delivery er age protidin sokal 9 tay phone e notification asbe — "Delivery dite X din baki". Delivered mark korle notification bondho hoye jabe.
-- **Side drawer:** Bame menu theke Dashboard / Hisab / Project Orders. Hibijibi nai, clean UI.
+- **Dashboard:** Total balance, income, cost, and separate balances for **bKash / Cash / Nagad / Rocket / Dutch Bangla Bank**. Upcoming project deliveries are also shown.
+- **Accounts:** All earning and costing records. Add income/cost with category, note, payment method (bKash/Cash/Nagad/Rocket/Dutch Bangla Bank) and date. Long-press an item to delete it.
+- **Project Orders:** Project name, customer, full price, advance, **due calculated automatically**, delivery date. Add equipment/expenses to each project (item + price); **total cost** and **profit (price - cost)** are calculated automatically.
+- **Daily notification:** Every day at 9 AM before delivery, the phone shows a notification — "X days left for delivery". Marking a project as delivered stops its notification.
+- **Side drawer:** Dashboard / Accounts / Project Orders from the left menu. Clean UI, no clutter.
 
-## APK banano (PC te)
+## Build the APK online (GitHub Actions)
 
-1. Flutter SDK install thakte hobe: https://docs.flutter.dev/get-started/install
-2. Ei folder e giye prothome Android project structure banaw (ekbar e lagbe):
-   ```
-   flutter create .
-   ```
-   (lib/main.dart ar pubspec.yaml thakbe, sudhu android/ folder toiri hobe)
-3. Package gula namaw:
-   ```
-   flutter pub get
-   ```
-4. Phone USB diye connect kore test:
-   ```
-   flutter run
-   ```
-5. APK banaw:
-   ```
-   flutter build apk --release
-   ```
-   APK paba: `build/app/outputs/flutter-apk/app-release.apk`
-   Oita phone e pathiye install koro.
+1. Create a GitHub repository and upload everything in this folder, including the `.github` folder.
+2. GitHub builds the APK automatically. Open the **Actions** tab to watch the build.
+3. When it finishes, download **hisab-app-apk** from the run — the APK is inside.
 
-## Notification er jonno joruri
+## Build the APK on a PC
 
-- App prothombar khulle **notification permission** chaibe — Allow dio. Na dile daily reminder asbe na.
-- Android 13+ e permission na dile notification dekhabe na. Settings > Apps > Hisab App > Notifications thekeo on kora jay.
-- Kisu phone e (Xiaomi/Redmi) battery saver app bondho kore dey, notification miss hote pare. Settings > Apps > Hisab App > Battery > **Unrestricted** kore dio, ar Autostart on rakho.
-- Notification protidin sokal 9 tay asbe. App majhe majhe khulle din er hisab refresh hoye jay.
-
-## Note
-
-- Data shared_preferences e JSON hishebe phone ei save thake. App uninstall korle data muche jabe, tai majhe majhe hisab er screenshot/backup rekho.
-- v1 (web app) er data eikhane auto asbe na, notun kore entry dite hobe.
+1. Install the Flutter SDK: https://docs.flutter.dev/get-started/install
+2. In this folder, create the Android project structure (needed once):
